@@ -1,0 +1,545 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>OGX Lawsuit · Guide 2026 · LawsuitWay</title>
+  <!-- Font & base styling -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,500;14..32,600;14..32,700;14..32,800&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      background: #f5f7fb;
+      color: #0a1a2b;
+      line-height: 1.6;
+    }
+
+    .container {
+      max-width: 1000px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* ===== HERO ===== */
+    .hero {
+      background: linear-gradient(145deg, #0a1a2b 0%, #1e3a5f 100%);
+      color: white;
+      padding: 64px 0 56px;
+      border-bottom: 6px solid #d4a373;
+      box-shadow: 0 12px 32px rgba(0,0,0,0.10);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero::after {
+      content: '';
+      position: absolute;
+      top: -40%;
+      right: -10%;
+      width: 400px;
+      height: 400px;
+      background: radial-gradient(circle, rgba(212,163,115,0.08) 0%, transparent 70%);
+      border-radius: 50%;
+      pointer-events: none;
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 2;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+    }
+
+    .hero-badge {
+      background: rgba(212, 163, 115, 0.18);
+      border: 1px solid rgba(212, 163, 115, 0.35);
+      padding: 6px 22px;
+      border-radius: 60px;
+      font-size: 0.8rem;
+      letter-spacing: 0.5px;
+      font-weight: 600;
+      color: #ecd5c0;
+      text-transform: uppercase;
+      margin-bottom: 18px;
+      display: inline-block;
+      backdrop-filter: blur(4px);
+    }
+
+    .hero h1 {
+      font-size: 3rem;
+      font-weight: 800;
+      line-height: 1.15;
+      max-width: 820px;
+      margin-bottom: 16px;
+      letter-spacing: -0.02em;
+    }
+
+    .hero h1 .highlight {
+      background: linear-gradient(135deg, #f5d7b3, #d4a373);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+
+    .hero p {
+      font-size: 1.2rem;
+      color: #d4dee8;
+      max-width: 660px;
+      margin-bottom: 28px;
+      opacity: 0.92;
+    }
+
+    .hero-cta {
+      display: flex;
+      gap: 14px;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+
+    .btn-primary {
+      background: #d4a373;
+      color: #0a1a2b;
+      border: none;
+      padding: 14px 38px;
+      border-radius: 60px;
+      font-weight: 700;
+      font-size: 1rem;
+      text-decoration: none;
+      transition: all 0.25s;
+      box-shadow: 0 6px 18px rgba(212, 163, 115, 0.35);
+      letter-spacing: 0.2px;
+    }
+
+    .btn-primary:hover {
+      background: #e0b68b;
+      transform: translateY(-3px);
+      box-shadow: 0 12px 26px rgba(212, 163, 115, 0.45);
+    }
+
+    .btn-outline-light {
+      background: transparent;
+      color: white;
+      border: 1.5px solid rgba(255,255,255,0.25);
+      padding: 14px 38px;
+      border-radius: 60px;
+      font-weight: 600;
+      text-decoration: none;
+      transition: all 0.25s;
+      backdrop-filter: blur(2px);
+    }
+
+    .btn-outline-light:hover {
+      background: rgba(255,255,255,0.08);
+      border-color: #d4a373;
+      transform: translateY(-2px);
+    }
+
+    /* ===== MAIN ARTICLE ===== */
+    .main-article {
+      background: white;
+      margin-top: -24px;
+      border-radius: 28px 28px 0 0;
+      padding: 44px 0 60px;
+      box-shadow: 0 -8px 32px rgba(0,0,0,0.02);
+    }
+
+    .article-content {
+      max-width: 820px;
+      margin: 0 auto;
+    }
+
+    .article-content h2 {
+      font-size: 2rem;
+      font-weight: 700;
+      margin-top: 2.6rem;
+      margin-bottom: 0.8rem;
+      letter-spacing: -0.01em;
+      color: #0a1a2b;
+      border-left: 6px solid #d4a373;
+      padding-left: 20px;
+    }
+
+    .article-content h3 {
+      font-size: 1.4rem;
+      font-weight: 600;
+      margin-top: 2rem;
+      margin-bottom: 0.5rem;
+      color: #1e3a5f;
+    }
+
+    .article-content p {
+      margin-bottom: 1.2rem;
+      font-size: 1.05rem;
+      color: #1f2a3f;
+    }
+
+    .article-content ul, .article-content ol {
+      margin: 0.8rem 0 1.4rem 1.8rem;
+    }
+
+    .article-content li {
+      margin-bottom: 0.5rem;
+      font-size: 1.02rem;
+    }
+
+    .highlight-box {
+      background: #f1f6fa;
+      border-left: 6px solid #d4a373;
+      padding: 20px 28px;
+      border-radius: 14px;
+      margin: 32px 0;
+    }
+
+    .highlight-box strong {
+      color: #0a1a2b;
+    }
+
+    .highlight-box a {
+      color: #b47b4b;
+      font-weight: 600;
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
+    .highlight-box a:hover {
+      color: #1e3a5f;
+    }
+
+    .divider {
+      width: 80px;
+      height: 4px;
+      background: #d4a373;
+      border-radius: 4px;
+      margin: 44px auto 32px;
+    }
+
+    .faq-item {
+      background: #f9fcff;
+      padding: 18px 26px;
+      border-radius: 16px;
+      margin-bottom: 16px;
+      border: 1px solid #e8edf3;
+      transition: 0.15s;
+    }
+
+    .faq-item:hover {
+      border-color: #d4a373;
+      background: #fcf8f2;
+    }
+
+    .faq-item strong {
+      display: block;
+      font-size: 1.1rem;
+      margin-bottom: 4px;
+      color: #0a1a2b;
+    }
+
+    .faq-item p {
+      margin-bottom: 0 !important;
+      font-size: 1rem !important;
+    }
+
+    .intro-link {
+      background: #f1f6fa;
+      padding: 12px 20px;
+      border-radius: 60px;
+      display: inline-block;
+      font-weight: 500;
+      font-size: 1.05rem;
+      margin-bottom: 1.6rem;
+    }
+
+    .intro-link a {
+      color: #b47b4b;
+      font-weight: 700;
+      text-decoration: underline;
+      text-underline-offset: 4px;
+    }
+
+    .intro-link a:hover {
+      color: #0a1a2b;
+    }
+
+    /* footer */
+    .site-footer {
+      background: #0a1a2b;
+      color: #b0c4d9;
+      padding: 34px 0;
+      text-align: center;
+      font-size: 0.95rem;
+      border-top: 2px solid #1e3a5f;
+    }
+
+    .site-footer a {
+      color: #d4a373;
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    .site-footer a:hover {
+      text-decoration: underline;
+      color: #f5d7b3;
+    }
+
+    /* responsive */
+    @media (max-width: 700px) {
+      .hero h1 {
+        font-size: 2.2rem;
+      }
+      .hero p {
+        font-size: 1rem;
+      }
+      .article-content h2 {
+        font-size: 1.6rem;
+        padding-left: 14px;
+      }
+      .article-content h3 {
+        font-size: 1.2rem;
+      }
+      .btn-primary, .btn-outline-light {
+        padding: 12px 26px;
+        font-size: 0.95rem;
+      }
+      .intro-link {
+        font-size: 0.95rem;
+        padding: 10px 16px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<!-- ===== HERO ===== -->
+<section class="hero">
+  <div class="container hero-content">
+    <div class="hero-badge">⚖️ Lawsuit Guide 2026</div>
+    <h1>OGX Lawsuit: <span class="highlight">Shampoo Payout, Safety &amp; Update</span></h1>
+    <p>Clear, factual breakdown of the OGX hair care litigation — ingredients, legal claims, reformulation, and what consumers should know in 2026.</p>
+    <div class="hero-cta">
+      <a href="#article-start" class="btn-primary">Read the full guide ↓</a>
+      <a href="https://lawsuitway.com/ogx-lawsuit/" target="_blank" rel="noopener" class="btn-outline-light">Official LawsuitWay</a>
+    </div>
+  </div>
+</section>
+
+<!-- ===== MAIN ARTICLE ===== -->
+<main class="main-article" id="article-start">
+  <div class="container article-content">
+
+    <!-- Introduction — ONLY hyperlink for "OGX Lawsuit" appears here -->
+    <div class="intro-link">
+      📌 <strong>OGX Lawsuit</strong> — for the most current case files and settlement information, visit the official 
+      <a href="https://lawsuitway.com/ogx-lawsuit/">OGX Lawsuit</a>.
+    </div>
+
+    <p>Millions of people have used OGX shampoos and conditioners for years because of their affordable pricing, attractive packaging, and formulas marketed to strengthen, moisturize, and repair hair. However, the brand became the subject of significant legal scrutiny after consumers alleged that certain OGX products caused unexpected hair loss, scalp irritation, and damage instead of improving hair health.</p>
+
+    <p>The controversy expanded beyond customer complaints when lawsuits questioned whether the company properly disclosed potential risks associated with certain ingredients found in some formulations. The resulting litigation sparked widespread discussion across social media, consumer forums, and the beauty industry.</p>
+
+    <p>If you're searching for accurate information about the OGX lawsuit, this guide explains the legal claims, ingredient concerns, products involved, settlement information, product safety, and what consumers should know in 2026.</p>
+
+    <hr style="margin: 2rem 0; border: 0; border-top: 2px dashed #dce3ec;">
+
+    <!-- ===== FULL ARTICLE CONTENT (from URL) ===== -->
+    <h2>Understanding the OGX Lawsuit</h2>
+    <p>The OGX lawsuit refers to multiple legal actions alleging that certain OGX hair care products contributed to excessive hair shedding, hair thinning, scalp irritation, and even permanent hair loss in some consumers.</p>
+    <p>Many lawsuits argued that the manufacturer marketed the products as nourishing and strengthening while allegedly failing to adequately warn consumers about potential risks linked to specific ingredients.</p>
+    <p>The litigation primarily focused on whether the company's advertising and labeling accurately reflected product safety and whether consumers were misled into believing the shampoos would improve hair health.</p>
+    <p>The lawsuits generally included claims involving:</p>
+    <ul>
+      <li>False advertising</li>
+      <li>Consumer protection violations</li>
+      <li>Product liability</li>
+      <li>Failure to warn</li>
+      <li>Negligence</li>
+      <li>Breach of warranty</li>
+    </ul>
+    <p>The company has denied wrongdoing in various legal proceedings while continuing to defend the safety of its products.</p>
+
+    <h2>Why Did Consumers File Lawsuits?</h2>
+    <p>Most plaintiffs shared similar experiences after using certain OGX shampoos or conditioners.</p>
+    <p>Reported symptoms included:</p>
+    <ul>
+      <li>Increased hair shedding</li>
+      <li>Noticeable thinning</li>
+      <li>Bald patches</li>
+      <li>Scalp inflammation</li>
+      <li>Dry scalp</li>
+      <li>Burning sensation</li>
+      <li>Itching</li>
+      <li>Brittle hair</li>
+      <li>Hair breakage</li>
+    </ul>
+    <p>Some consumers claimed their symptoms appeared within weeks of beginning regular use, while others reported gradual hair loss over several months.</p>
+    <p>Not every user experienced these issues. Many consumers have used OGX products without reporting significant adverse effects.</p>
+
+    <h2>The Ingredient at the Center of the Controversy</h2>
+    <p>Much of the legal discussion centered around DMDM Hydantoin, a preservative that has been used in numerous cosmetic and personal care products for decades.</p>
+    <p>DMDM Hydantoin is known as a formaldehyde-releasing preservative. This means it slowly releases very small amounts of formaldehyde over time to prevent bacteria and mold growth inside cosmetic products.</p>
+    <p>While regulatory agencies allow its use within established safety limits, critics argued that repeated exposure could contribute to scalp irritation in sensitive individuals.</p>
+    <p>Some lawsuits alleged that prolonged irritation could indirectly contribute to hair shedding or worsening hair conditions.</p>
+    <p>However, scientists generally note an important distinction:</p>
+    <ul>
+      <li>Hair shedding can result from scalp inflammation.</li>
+      <li>Hair breakage differs from hair loss.</li>
+      <li>Hair loss may have many unrelated medical causes.</li>
+    </ul>
+    <p>This distinction became an important issue throughout the litigation.</p>
+
+    <h2>Which OGX Products Were Mentioned in Lawsuits?</h2>
+    <p>Various lawsuits referenced products containing DMDM Hydantoin.</p>
+    <p>Examples included certain formulations of:</p>
+    <ul>
+      <li>OGX Biotin &amp; Collagen Shampoo</li>
+      <li>OGX Biotin &amp; Collagen Conditioner</li>
+      <li>OGX Extra Strength Coconut Miracle Oil Shampoo</li>
+      <li>OGX Argan Oil of Morocco Shampoo</li>
+      <li>OGX Tea Tree Mint Shampoo</li>
+      <li>Additional shampoos and conditioners containing DMDM Hydantoin</li>
+    </ul>
+    <p>It is important to understand that formulations can change over time.</p>
+    <p>Some products once containing the preservative may later have been reformulated.</p>
+    <p>Consumers should always review the ingredient label on the current product rather than relying on older online ingredient lists.</p>
+
+    <h2>Timeline of the OGX Lawsuit</h2>
+    <h3>Before the Lawsuits</h3>
+    <p>OGX became one of the fastest-growing drugstore hair care brands. Its products were widely available through Walmart, Target, CVS, Walgreens, Amazon, and grocery stores. Marketing emphasized healthier, thicker, stronger, and shinier hair.</p>
+    <h3>Consumer Complaints Increase</h3>
+    <p>Online reviews gradually began mentioning excessive shedding, hair breakage, and scalp discomfort. Social media amplified these complaints.</p>
+    <h3>Legal Filings Begin</h3>
+    <p>Attorneys filed lawsuits alleging consumers had been harmed after using certain OGX products. Several lawsuits sought class-action status. Others were filed as individual product liability claims.</p>
+    <h3>Product Reformulation</h3>
+    <p>Eventually, Johnson &amp; Johnson Consumer Inc. announced plans to remove DMDM Hydantoin from OGX products. The reformulation became one of the most significant developments related to the controversy.</p>
+
+    <h2>Who Manufactures OGX?</h2>
+    <p>OGX was originally developed by Vogue International. Johnson &amp; Johnson later acquired Vogue International, making OGX part of its consumer products business. Following corporate restructuring, the consumer health business became part of Kenvue, which now manages numerous well-known consumer brands.</p>
+    <p>Corporate ownership changes do not automatically determine liability in ongoing or past litigation, but they are relevant to understanding the brand's history.</p>
+
+    <h2>Was There a Class Action Lawsuit?</h2>
+    <p>Several lawsuits involving OGX were filed as proposed class actions. A class action allows multiple consumers with similar allegations to pursue legal claims together rather than filing individual lawsuits. However, not every proposed class action receives certification. Some cases settle individually. Others are dismissed. Some continue through litigation. The procedural status can differ significantly depending on the court and the specific legal claims.</p>
+
+    <h2>OGX Lawsuit Update for 2026</h2>
+    <p>As of 2026, public attention surrounding the OGX lawsuit has shifted from initial allegations toward product reformulations and the status of pending legal claims.</p>
+    <p>Key developments include:</p>
+    <ul>
+      <li>Numerous lawsuits have progressed through different stages of litigation.</li>
+      <li>Some legal disputes have been resolved, while others remain active.</li>
+      <li>Reformulated products without DMDM Hydantoin are now widely available.</li>
+      <li>Consumer discussions continue regarding ingredient transparency.</li>
+    </ul>
+    <p>Because lawsuits often proceed independently across different jurisdictions, there is no single nationwide outcome that applies to every claim.</p>
+
+    <h2>Has There Been an OGX Shampoo Lawsuit Payout?</h2>
+    <p>Many consumers search for payout information after hearing about the lawsuits. At present, there is no broadly applicable nationwide payout available to every OGX customer simply because they purchased the products.</p>
+    <p>Any compensation depends on factors such as the specific lawsuit, court decisions, settlement agreements, individual claims, and evidence supporting alleged damages. Consumers should be cautious about unofficial websites promising guaranteed payments or settlement checks.</p>
+
+    <h2>Is OGX Safe Now?</h2>
+    <p>This is one of the most common questions consumers ask. Current OGX products have undergone formulation changes, and many no longer contain DMDM Hydantoin.</p>
+    <p>That said, "safe" is not a one-size-fits-all answer. Hair care products affect individuals differently depending on skin sensitivity, allergies, existing scalp conditions, hair type, and other cosmetic products being used.</p>
+    <p>Many people continue using OGX products without experiencing adverse effects. Anyone who develops irritation should discontinue use and consult an appropriate healthcare professional if symptoms persist.</p>
+
+    <h2>Does OGX Still Cause Hair Loss?</h2>
+    <p>There is no definitive scientific conclusion that OGX products universally cause hair loss. Hair loss is a complex condition influenced by numerous factors, including genetics, hormonal changes, stress, illness, nutritional deficiencies, medications, autoimmune disorders, and hair styling practices.</p>
+    <p>Some consumers reported hair shedding while using certain OGX products. Others experienced no problems at all. For this reason, individual experiences alone cannot establish that a product causes hair loss in every user.</p>
+
+    <h2>Is OGX Shampoo Bad for Your Hair?</h2>
+    <p>Not necessarily. Whether a shampoo performs well depends on individual hair needs and scalp health. Many consumers continue to report positive experiences using OGX products. However, individuals with sensitive skin or known preservative allergies may prefer reviewing ingredient labels carefully before purchasing.</p>
+    <p>Choosing a shampoo based on hair texture, scalp condition, ingredient preferences, or dermatologist recommendations is generally more useful than relying solely on online reviews.</p>
+
+    <h2>Consumer Reactions Across Reddit and Online Communities</h2>
+    <p>Online discussions have played a major role in keeping the controversy visible. On Reddit and other beauty forums, users have shared a wide range of experiences.</p>
+    <p>Common themes include:</p>
+    <ul>
+      <li><strong>Positive experiences:</strong> Improved softness, better moisture, pleasant fragrance, affordable pricing.</li>
+      <li><strong>Negative experiences:</strong> Increased shedding, dryness, scalp irritation, breakage.</li>
+    </ul>
+    <p>While these discussions can help consumers understand different experiences, they should not be treated as scientific evidence because individual results vary significantly.</p>
+
+    <h2>What Should Consumers Do Before Buying Hair Care Products?</h2>
+    <p>The OGX controversy highlights the importance of informed purchasing decisions. Consumers can reduce uncertainty by:</p>
+    <ul>
+      <li>Reading current ingredient labels</li>
+      <li>Checking for updated formulations</li>
+      <li>Performing a patch test when appropriate</li>
+      <li>Monitoring scalp reactions</li>
+      <li>Consulting a dermatologist if persistent irritation occurs</li>
+      <li>Reviewing independent product research rather than relying solely on social media</li>
+    </ul>
+    <p>These steps apply to any hair care brand, not only OGX.</p>
+
+    <h2>How the Lawsuit Affected the Beauty Industry</h2>
+    <p>The litigation prompted broader discussions throughout the cosmetic industry about ingredient transparency, preservative safety, consumer trust, marketing language, scientific communication, and product labeling. Manufacturers increasingly recognize that consumers want greater clarity regarding cosmetic ingredients and potential sensitivities. The controversy also encouraged many shoppers to become more informed about cosmetic ingredient lists before purchasing products.</p>
+
+    <h2>Key Takeaways</h2>
+    <div class="highlight-box">
+      <p>The OGX lawsuit became one of the most widely discussed cosmetic product lawsuits in recent years because it combined consumer safety concerns with allegations involving product marketing and ingredient disclosure.</p>
+      <p>Although many consumers reported hair loss or scalp irritation after using certain OGX products, experiences have varied considerably, and hair loss can result from many unrelated factors. The lawsuits primarily questioned whether consumers received adequate information regarding ingredients rather than establishing that every OGX product causes hair loss.</p>
+      <p>Today's OGX formulations differ from many earlier versions, making it important to evaluate products based on their current ingredient lists rather than outdated information circulating online.</p>
+    </div>
+
+    <p style="margin: 1.8rem 0 0.5rem;"><strong>Read also:</strong> HexClad Lawsuit · Gabapentin Lawsuit · The Wellness Company Lawsuit · BSA Lawsuit Update · Vseebox Lawsuit</p>
+
+    <div class="divider"></div>
+
+    <!-- FAQ -->
+    <h2 style="margin-top: 0;">Frequently Asked Questions</h2>
+
+    <div class="faq-item">
+      <strong>What is the OGX lawsuit about?</strong>
+      <p>The lawsuit involves allegations that certain OGX shampoos and conditioners caused hair loss, scalp irritation, or hair damage while being marketed as products that promote healthier hair. The manufacturer has denied wrongdoing in the litigation.</p>
+    </div>
+
+    <div class="faq-item">
+      <strong>Which ingredient was most frequently mentioned in the lawsuit?</strong>
+      <p>Many legal claims focused on DMDM Hydantoin, a preservative that releases small amounts of formaldehyde over time. Concerns centered on whether it could trigger irritation in some users and whether consumers were adequately informed.</p>
+    </div>
+
+    <div class="faq-item">
+      <strong>Can I still buy OGX shampoo today?</strong>
+      <p>Yes. OGX products continue to be sold by major retailers. Many current formulations have been updated, so ingredient lists may differ from older versions that were discussed during the lawsuit.</p>
+    </div>
+
+    <div class="faq-item">
+      <strong>Has everyone who bought OGX shampoo received a settlement payout?</strong>
+      <p>No. There is no universal payout available to every purchaser. Eligibility for any compensation depends on the specific legal case, settlement terms, or court rulings applicable to an individual claim.</p>
+    </div>
+
+    <div class="faq-item">
+      <strong>Should I stop using OGX products because of the lawsuit?</strong>
+      <p>Not necessarily. Many people continue using OGX products without experiencing problems, while others may have sensitivities to certain ingredients. If you notice irritation, unusual shedding, or other concerning symptoms, discontinue use and seek guidance from a qualified healthcare professional.</p>
+    </div>
+
+    <h2>Conclusion</h2>
+    <p>The OGX lawsuit brought significant attention to consumer concerns about hair care ingredients, product labeling, and transparency. While many individuals reported hair loss and scalp irritation after using certain OGX shampoos and conditioners, others experienced no adverse effects. The lawsuits focused on allegations regarding product safety and marketing, and the manufacturer has denied wrongdoing. Since then, many OGX products have been reformulated, making it important for consumers to check current ingredient labels rather than relying on outdated information.</p>
+    <p>Ultimately, choosing the right shampoo depends on your individual hair type, scalp sensitivity, and personal needs. If you are considering OGX products, staying informed about ingredients, monitoring how your hair responds, and consulting a healthcare professional if you experience persistent hair loss or irritation are practical steps. As legal proceedings continue to evolve, consumers should rely on verified updates instead of rumors or unconfirmed claims circulating online.</p>
+
+    <!-- subtle reminder (no extra link) -->
+    <p style="margin-top: 2.5rem; font-size: 0.95rem; color: #4a5e77; border-top: 1px solid #e2e8f0; padding-top: 1.8rem; text-align: center;">
+      For official docket information and case updates, visit the <strong>OGX Lawsuit</strong> coverage on LawsuitWay.
+    </p>
+
+  </div>
+</main>
+
+<!-- ===== FOOTER ===== -->
+<footer class="site-footer">
+  <div class="container">
+    <p style="margin-bottom: 6px;">© 2026 · <strong>Lawsuit Way</strong> — legal information for consumers</p>
+    <p style="font-size: 0.9rem; opacity: 0.7;">This content is for informational purposes only and does not constitute legal advice. 
+    <br>Always consult a qualified attorney for legal matters.</p>
+    <p style="margin-top: 10px;"><a href="https://lawsuitway.com/ogx-lawsuit/" target="_blank" rel="noopener">📄 OGX Lawsuit Full Coverage →</a></p>
+  </div>
+</footer>
+
+</body>
+</html>
